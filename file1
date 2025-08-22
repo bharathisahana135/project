@@ -1,0 +1,2 @@
+a="sahana"
+print(a)
